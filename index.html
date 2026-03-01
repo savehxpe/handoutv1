@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ENTER OUTWORLD — SaveHXPE</title>
+<meta name="description" content="Enter the Outworld System. Exclusive music, gated vault access, and community quests from SaveHXPE."/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<!-- NOISE OVERLAY -->
+<div class="noise-overlay"></div>
+
+<!-- ============ NODE 01: LANDING ============ -->
+<section id="node-landing" class="node active">
+  <div class="landing-grid-bg"></div>
+  <div class="landing-gradient"></div>
+  <div class="landing-top-line"></div>
+
+  <header class="landing-header">
+    <div class="sys-status">
+      <span class="corner-tl"></span>
+      SYSTEM_STATUS: <span class="status-online">ONLINE</span>
+    </div>
+    <div class="sys-version">
+      V.1.0.7 // SAVEHXPE
+      <span class="corner-tr"></span>
+    </div>
+  </header>
+
+  <main class="landing-main">
+    <div class="cube-container" id="cube-container">
+      <div class="cube">
+        <div class="cube-face cube-front"></div>
+        <div class="cube-face cube-back"></div>
+        <div class="cube-face cube-left"></div>
+        <div class="cube-face cube-right"></div>
+        <div class="cube-face cube-top"></div>
+        <div class="cube-face cube-bottom"></div>
+      </div>
+    </div>
+    <h1 class="landing-title">ENTER <span class="gold-text">OUTWORLD</span></h1>
+    <p class="landing-sub">STEP INSIDE, UNLOCK THE HANDOUT UNIVERSE.</p>
+    <button class="enter-btn" id="enterBtn">
+      <span>ENTER</span>
+      <div class="btn-shine"></div>
+    </button>
+    <p class="landing-restricted">ACCESS RESTRICTED // MEMBERS ONLY</p>
+  </main>
+
+  <footer class="landing-footer">
+    <span class="corner-bl"></span>
+    <span class="corner-br"></span>
+  </footer>
+</section>
+
+<!-- ============ NODE 02: HUB ============ -->
+<section id="node-hub" class="node">
+  <div class="hub-bg-dots"></div>
+  <nav class="hub-nav">
+    <div class="hub-nav-left">
+      <div class="hub-logo">H</div>
+      <span class="hub-logo-text">HANDOUT HUB</span>
+    </div>
+    <div class="hub-progress-wrap">
+      <span class="hub-progress-label">HUB COMPLETION</span>
+      <div class="hub-progress-bar"><div class="hub-progress-fill" id="hubProgressFill"></div></div>
+      <span class="hub-progress-pct" id="hubProgressPct">65%</span>
+    </div>
+    <div class="hub-nav-right">
+      <button class="hub-account-btn" id="accountBtn">ACCOUNT</button>
+      <div class="hub-avatar"></div>
+    </div>
+  </nav>
+
+  <div class="hub-content">
+    <div class="hub-left">
+      <div class="hub-hero-card">
+        <div class="hub-hero-accent-tl"></div>
+        <div class="hub-hero-accent-br"></div>
+        <div class="hub-hero-img">
+          <div class="hub-hero-vinyl"></div>
+          <h2 class="hub-hero-title">HANDO<br/><span class="hub-hero-remix">REMIX</span></h2>
+          <div class="hub-hero-badge"><span class="material-symbols-outlined" style="font-size:14px">verified</span> OFFICIAL CAMPAIGN HUB</div>
+        </div>
+      </div>
+      <div class="hub-status-card">
+        <h3 class="hub-status-title">PROJECT STATUS</h3>
+        <p class="hub-status-desc">You have unlocked 4 of 6 exclusive modules. Complete the remaining tasks to access the Gold Tier download.</p>
+        <div class="hub-status-tags">
+          <span class="tag tag-unlocked">AUDIO UNLOCKED</span>
+          <span class="tag tag-unlocked">LYRICS UNLOCKED</span>
+          <span class="tag tag-locked">VIDEO LOCKED</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hub-right">
+      <div class="hub-module hub-audio">
+        <div class="hub-module-header">
+          <span class="material-symbols-outlined">graphic_eq</span>
+          <span>REMIX DEMO V.02</span>
+          <span class="exclusive-badge">EXCLUSIVE</span>
+        </div>
+        <div class="hub-audio-player">
+          <div class="hub-audio-art"></div>
+          <div class="hub-audio-wave" id="audioWave"></div>
+        </div>
+        <div class="hub-audio-controls">
+          <span class="hub-audio-time">00:45 / 02:30</span>
+          <button class="hub-play-btn" id="playSnippetBtn"><span class="material-symbols-outlined">play_arrow</span> PLAY SNIPPET</button>
+        </div>
+      </div>
+
+      <div class="hub-module hub-lyrics">
+        <div class="hub-lyrics-content">
+          <h3>LYRICS SHEET</h3>
+          <span class="hub-lyrics-meta">PDF • 2.4 MB</span>
+        </div>
+        <span class="material-symbols-outlined hub-lyrics-icon">queue_music</span>
+      </div>
+
+      <div class="hub-bts">
+        <div class="hub-bts-header">
+          <h3>BEHIND THE SCENES</h3>
+          <a href="#" class="hub-bts-link">VIEW GALLERY →</a>
+        </div>
+        <div class="hub-bts-grid">
+          <div class="hub-bts-img"></div>
+          <div class="hub-bts-img"></div>
+          <div class="hub-bts-img"></div>
+        </div>
+      </div>
+
+      <div class="hub-cta-card">
+        <h3>UNLOCK THE FULL ALBUM</h3>
+        <p>Get instant access to all 12 tracks, high-res artwork, and the exclusive documentary.</p>
+        <button class="hub-preorder-btn" id="preorderBtn">PRE-ORDER NOW</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="hub-bottom-nav">
+    <button class="nav-pill active" data-target="node-hub">Hub</button>
+    <button class="nav-pill" data-target="node-vault">Vault</button>
+    <button class="nav-pill" data-target="node-social">Community</button>
+  </div>
+</section>
+
+<!-- ============ NODE 03: VAULT ============ -->
+<section id="node-vault" class="node">
+  <div class="vault-grid-bg"></div>
+  <div class="vault-gradient"></div>
+  <div class="vault-top-line"></div>
+
+  <header class="vault-header">
+    <div class="vault-badge">
+      <span class="pulse-dot"></span>
+      System Locked // Level 3 Security
+    </div>
+    <h1 class="vault-title">Outworld <span class="gold-text">Vault</span></h1>
+    <p class="vault-desc">Secure access required. This vault contains high-value assets intended for authorized personnel only.</p>
+  </header>
+
+  <div class="vault-body">
+    <div class="vault-sidebar-left">
+      <div class="vault-timer-card">
+        <span class="material-symbols-outlined vault-timer-icon">lock_clock</span>
+        <h4 class="vault-timer-label">Auto-Seal Timer</h4>
+        <div class="vault-timer-digits">
+          <span class="vt-num" id="vtDays">06</span><span class="vt-sep">D :</span>
+          <span class="vt-num" id="vtHours">23</span><span class="vt-sep">H :</span>
+          <span class="vt-num" id="vtMins">41</span><span class="vt-sep">M</span>
+        </div>
+        <div class="vault-timer-bar"><div class="vault-timer-fill"></div></div>
+        <p class="vault-urgency">CRITICAL URGENCY</p>
+      </div>
+      <div class="vault-contents-card">
+        <h4>Vault Contents</h4>
+        <ul class="vault-contents-list">
+          <li><span class="material-symbols-outlined gold-icon">music_note</span> Production Stems (WAV)</li>
+          <li><span class="material-symbols-outlined gold-icon">album</span> Remix Demo (Full)</li>
+          <li><span class="material-symbols-outlined gold-icon">sell</span> Merch Discount Code</li>
+          <li class="vault-hidden"><span class="material-symbols-outlined">lock</span> + 2 Hidden Bonus Files</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="vault-lock-area">
+      <div class="vault-lock-container" id="vaultLockContainer">
+        <div class="vault-ring-outer"></div>
+        <div class="vault-ring-inner"></div>
+        <div class="vault-scan-line"></div>
+        <div class="vault-lock-core">
+          <span class="material-symbols-outlined vault-lock-icon">lock</span>
+        </div>
+        <div class="vault-preview-overlay">
+          <p class="vault-preview-title">Preview Access</p>
+          <div class="vault-preview-grid">
+            <div class="vault-preview-thumb"></div>
+            <div class="vault-preview-thumb"></div>
+            <div class="vault-preview-thumb"></div>
+          </div>
+          <span class="vault-preview-sub">Encrypted Assets Detected</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="vault-sidebar-right">
+      <div class="vault-auth-card">
+        <div class="vault-auth-corner-tl"></div>
+        <div class="vault-auth-corner-br"></div>
+        <h2 class="vault-auth-title">Authenticate</h2>
+        <p class="vault-auth-sub">Enter credentials to decrypt vault.</p>
+        <form class="vault-auth-form" id="vaultForm">
+          <label class="vault-auth-label">Access Protocol</label>
+          <div class="vault-auth-input-wrap">
+            <input type="email" placeholder="Connect Email or Access Code" class="vault-auth-input" id="vaultEmail"/>
+            <span class="material-symbols-outlined vault-auth-key">key</span>
+          </div>
+          <button type="submit" class="vault-unlock-btn">
+            <span class="material-symbols-outlined">lock_open</span> Unlock Vault
+            <div class="btn-shine"></div>
+          </button>
+        </form>
+        <div class="vault-auth-footer">
+          <span>ID: 994-AX-01</span>
+          <span><span class="online-dot"></span> Server Online</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="standard-footer">
+    <div class="footer-item"><span>Encryption</span><span>AES-256 GCM</span></div>
+    <div class="footer-item"><span>File Size</span><span>1.4 GB Total</span></div>
+    <div class="footer-item"><span>Downloads</span><span>Limited: 1/IP</span></div>
+    <div class="footer-item"><span>Support</span><span>sys_admin@outworld.net</span></div>
+  </footer>
+
+  <div class="hub-bottom-nav">
+    <button class="nav-pill" data-target="node-hub">Hub</button>
+    <button class="nav-pill active" data-target="node-vault">Vault</button>
+    <button class="nav-pill" data-target="node-social">Community</button>
+  </div>
+</section>
+
+<!-- ============ NODE 04: SOCIAL ============ -->
+<section id="node-social" class="node">
+  <div class="social-bg"></div>
+  <div class="social-grid">
+    <div class="social-left">
+      <div class="social-profile-card">
+        <div class="social-xp-ring">
+          <svg viewBox="0 0 120 120">
+            <circle class="ring-bg" cx="60" cy="60" r="54" fill="transparent" stroke="rgba(255,255,255,0.1)" stroke-width="4"/>
+            <circle class="ring-fill" cx="60" cy="60" r="54" fill="transparent" stroke="var(--neon-gold)" stroke-width="4" stroke-dasharray="339.292" stroke-dashoffset="110" stroke-linecap="round"/>
+          </svg>
+          <div class="social-rank-inner">
+            <span class="material-symbols-outlined social-rank-icon">rocket_launch</span>
+            <span class="social-rank-label">Rank 03</span>
+          </div>
+        </div>
+        <h2 class="social-username">Outworld Explorer</h2>
+        <p class="social-clearance">Level 3 Clearance // Signal Strength: <span id="signalStrength">68</span>%</p>
+        <div class="social-xp-display">
+          <span>XP Gained</span>
+          <span class="social-xp-value" id="xpDisplay">4,520 / 6,000</span>
+        </div>
+        <div class="social-xp-bar"><div class="social-xp-fill" id="xpBarFill"></div></div>
+        <div class="social-links">
+          <div class="social-link-icon">Discord</div>
+          <div class="social-link-icon">X</div>
+          <div class="social-link-icon"><span class="material-symbols-outlined" style="font-size:16px">settings</span></div>
+        </div>
+      </div>
+
+      <div class="social-stats-row">
+        <div class="social-stat"><span class="stat-label">Streak</span><span class="stat-value">12 Days</span></div>
+        <div class="social-stat"><span class="stat-label">Credits</span><span class="stat-value">850</span></div>
+      </div>
+
+      <div class="social-badges-card">
+        <h4><span class="badge-dot"></span> Recent Badges</h4>
+        <div class="badges-row">
+          <div class="badge-circle badge-purple" title="Early Adopter"><span class="material-symbols-outlined">verified</span></div>
+          <div class="badge-circle badge-cyan" title="Viral Vector"><span class="material-symbols-outlined">share</span></div>
+          <div class="badge-circle badge-green" title="Chatterbox"><span class="material-symbols-outlined">forum</span></div>
+          <div class="badge-circle badge-locked"><span class="material-symbols-outlined">lock</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="social-right">
+      <div class="social-quests-header">
+        <div>
+          <div class="signal-incoming"><span class="pulse-dot-sm"></span> Signal Incoming</div>
+          <h1 class="quests-title">Active Quests</h1>
+        </div>
+        <div class="server-time">Server Time: <span>14:02 UTC</span></div>
+      </div>
+
+      <div class="quest-featured" id="questDiscord">
+        <div class="quest-featured-glow"></div>
+        <div class="quest-featured-inner">
+          <div class="quest-featured-content">
+            <div class="quest-tags">
+              <span class="quest-tag-priority">Daily Priority</span>
+              <span class="quest-tag-time"><span class="material-symbols-outlined" style="font-size:14px">schedule</span> Expires in 4h</span>
+            </div>
+            <h3>Initialize Protocol: Discord Verification</h3>
+            <p>Join the core channel and verify your identity to unlock the 'Operative' role and access hidden channels.</p>
+            <div class="quest-agents">
+              <div class="agent-avatars"><div class="aa"></div><div class="aa"></div><div class="aa aa-count">+42</div></div>
+              <span>Agents completed this recently</span>
+            </div>
+          </div>
+          <div class="quest-featured-action">
+            <div class="quest-reward-label">Reward</div>
+            <div class="quest-reward-value"><span class="material-symbols-outlined">stars</span> 500 XP</div>
+            <button class="quest-complete-btn quest-btn" data-xp="500">Complete <span class="material-symbols-outlined">arrow_forward</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="quests-grid">
+        <div class="quest-card" id="questYoutube">
+          <div class="quest-card-accent" style="background:#ef4444"></div>
+          <div class="quest-card-top"><div class="quest-platform-icon" style="background:rgba(239,68,68,0.1)"><span class="material-symbols-outlined" style="color:#ef4444">play_circle</span></div><span class="quest-type">Video Intel</span></div>
+          <h4>Watch "Project Genesis"</h4>
+          <p>Analyze the latest briefing video on our official channel.</p>
+          <div class="quest-card-bottom"><span class="quest-xp">+ 150 XP</span><button class="quest-start-btn quest-btn" data-xp="150">Start</button></div>
+        </div>
+        <div class="quest-card" id="questTelegram">
+          <div class="quest-card-accent" style="background:#0088cc"></div>
+          <div class="quest-card-top"><div class="quest-platform-icon" style="background:rgba(0,136,204,0.1)"><span class="material-symbols-outlined" style="color:#0088cc">chat</span></div><span class="quest-type">Comm Link</span></div>
+          <h4>Join Telegram Channel</h4>
+          <p>Secure your spot in the encrypted comms channel.</p>
+          <div class="quest-card-bottom"><span class="quest-xp">+ 100 XP</span><button class="quest-start-btn quest-btn" data-xp="100">Start</button></div>
+        </div>
+        <div class="quest-card" id="questTiktok">
+          <div class="quest-card-accent" style="background:#ec4899"></div>
+          <div class="quest-card-top"><div class="quest-platform-icon" style="background:rgba(236,72,153,0.1)"><span class="material-symbols-outlined" style="color:#ec4899">music_video</span></div><span class="quest-type">Propaganda</span></div>
+          <h4>Share Signal on TikTok</h4>
+          <p>Create a duet or reaction. Use tag #OutworldSignal.</p>
+          <div class="quest-card-bottom"><span class="quest-xp">+ 300 XP</span><button class="quest-start-btn quest-btn" data-xp="300">Start</button></div>
+        </div>
+        <div class="quest-card quest-locked">
+          <div class="quest-locked-overlay"><span class="material-symbols-outlined">lock</span> Level 4 Required</div>
+          <div class="quest-card-top"><div class="quest-platform-icon"><span class="material-symbols-outlined">inventory_2</span></div><span class="quest-type">Loot Drop</span></div>
+          <h4>Claim Founders NFT</h4>
+          <p>Exclusive digital asset for early supporters.</p>
+          <div class="quest-card-bottom"><span class="quest-xp legendary">LEGENDARY</span></div>
+        </div>
+      </div>
+
+      <div class="recruit-bar">
+        <div class="recruit-info">
+          <div class="recruit-icon"><span class="material-symbols-outlined">group_add</span></div>
+          <div><h4>Recruit New Agents</h4><p>Earn 10% of their XP for life.</p></div>
+        </div>
+        <div class="recruit-link-wrap">
+          <div class="recruit-link">outworld.io/ref/agent-003</div>
+          <button class="recruit-copy-btn" id="copyRefBtn"><span class="material-symbols-outlined">content_copy</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="standard-footer">
+    <div class="footer-item"><span>Encryption</span><span>AES-256 GCM</span></div>
+    <div class="footer-item"><span>File Size</span><span>1.4 GB Total</span></div>
+    <div class="footer-item"><span>Downloads</span><span>Limited: 1/IP</span></div>
+    <div class="footer-item"><span>Support</span><span>sys_admin@outworld.net</span></div>
+  </footer>
+
+  <div class="hub-bottom-nav">
+    <button class="nav-pill" data-target="node-hub">Hub</button>
+    <button class="nav-pill" data-target="node-vault">Vault</button>
+    <button class="nav-pill active" data-target="node-social">Community</button>
+  </div>
+</section>
+
+<!-- ============ NODE 05: EXIT INTENT OVERLAY ============ -->
+<div id="exitOverlay" class="exit-overlay">
+  <div class="exit-modal">
+    <button class="exit-close-btn" id="exitCloseBtn"><span class="material-symbols-outlined">close</span></button>
+    <div class="exit-left">
+      <div class="exit-img-bg"></div>
+      <div class="exit-img-gradient"></div>
+      <div class="exit-img-label"><p>Archive Access</p><p class="exit-variant">Variant 06 / 07</p></div>
+    </div>
+    <div class="exit-right">
+      <div class="exit-fingerprint"><span class="material-symbols-outlined">fingerprint</span></div>
+      <div class="exit-content">
+        <div class="exit-restricted"><span class="material-symbols-outlined" style="font-size:14px">lock</span> Restricted Content Detected</div>
+        <h2>WAIT—YOU FORGOT YOUR <span class="exit-italic">SECRET BONUS.</span></h2>
+        <p>Before you depart to the surface web, claim your exclusive access key. We've reserved a hidden demo track and priority newsletter status just for you.</p>
+      </div>
+      <div class="exit-offers">
+        <div class="exit-offer"><span class="material-symbols-outlined gold-icon">music_note</span><div><h4>Unreleased 'Midnight' Demo</h4><p>High-fidelity WAV format. Direct download.</p></div></div>
+        <div class="exit-offer"><span class="material-symbols-outlined gold-icon">mark_email_unread</span><div><h4>Inner Circle Newsletter</h4><p>Early access to tour dates and merch drops.</p></div></div>
+      </div>
+      <form class="exit-form" id="exitForm">
+        <div class="exit-input-wrap">
+          <span class="material-symbols-outlined exit-input-icon">alternate_email</span>
+          <input type="email" placeholder="Enter your private email" required class="exit-input" id="exitEmail"/>
+        </div>
+        <button type="submit" class="exit-submit-btn"><span class="material-symbols-outlined">key</span> Click to Unlock</button>
+        <p class="exit-fine-print">Secure 256-bit Encryption • Zero Spam Policy</p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SCARCITY POP-UP ============ -->
+<div id="scarcityPopup" class="scarcity-popup">
+  <div class="scarcity-modal">
+    <button class="scarcity-close" id="scarcityClose"><span class="material-symbols-outlined">close</span></button>
+    <div class="scarcity-border-glow"></div>
+    <span class="material-symbols-outlined scarcity-lock-icon">lock</span>
+    <h2 class="scarcity-title">THE VAULT IS CLOSING</h2>
+    <div class="scarcity-timer">
+      <div class="sc-unit"><span id="scDays">06</span><small>DAYS</small></div><span class="sc-colon">:</span>
+      <div class="sc-unit"><span id="scHours">23</span><small>HOURS</small></div><span class="sc-colon">:</span>
+      <div class="sc-unit"><span id="scMins">45</span><small>MINUTES</small></div><span class="sc-colon">:</span>
+      <div class="sc-unit"><span id="scSecs">12</span><small>SECONDS</small></div>
+    </div>
+    <p class="scarcity-sub">UNLOCK YOUR ACCESS BEFORE IT DISAPPEARS.</p>
+    <button class="scarcity-cta" id="scarcityCta">ACCESS NOW →</button>
+    <p class="scarcity-encrypt"><span class="material-symbols-outlined" style="font-size:14px">verified_user</span> Secure 256-bit Encrypted Access</p>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

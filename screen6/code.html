@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Exit Intent Secret Bonus Overlay</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --overlay-bg: rgba(0, 0, 0, 0.85);
+            --modal-bg: #0a0a0a;
+            --text-primary: #ffffff;
+            --text-secondary: #a3a3a3;
+            --accent-color: #d4af37;--border-color: #333333;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .shimmer-btn {
+            background: linear-gradient(110deg, #d4af37 45%, #f3e5ab 55%, #d4af37);
+            background-size: 200% 100%;
+            animation: shimmer 3s infinite linear;
+        }
+        @keyframes shimmer {
+            0% {
+                background-position: 200% 0;
+            }
+            100% {
+                background-position: -200% 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen relative overflow-hidden">
+<div class="blur-sm pointer-events-none select-none h-screen w-full flex flex-col items-center justify-center bg-white text-black opacity-30">
+<h1 class="text-6xl font-bold mb-4">OUTWORLD SYSTEM</h1>
+<p class="text-xl">Scroll to explore the archives.</p>
+</div>
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-[var(--overlay-bg)] backdrop-blur-md p-4 md:p-8">
+<div class="relative w-full max-w-5xl bg-[var(--modal-bg)] border border-[var(--border-color)] shadow-2xl flex flex-col md:flex-row overflow-hidden">
+<button class="absolute top-4 right-4 z-20 text-[var(--text-secondary)] hover:text-white transition-colors duration-200">
+<span class="material-symbols-outlined text-3xl">close</span>
+</button>
+<div class="w-full md:w-1/2 relative bg-black min-h-[300px] md:min-h-[600px] overflow-hidden group">
+<div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&amp;w=2564&amp;auto=format&amp;fit=crop')] bg-cover bg-center grayscale contrast-125 opacity-60 mix-blend-overlay"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<img alt="Cryptic Symbol" class="w-full h-full object-cover opacity-80 mix-blend-luminosity hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQWzrGHfJdSH5KnLFDb1SPoT7MjCs673WkXeo48ZeklVGfoGJ4lZlbt-epGNFN2tHP8GxMlhLY04EbGaYE1BQz3I5sPwPFOnyaWjRLUoeu_eKyLB3u7adSNLNQ6pPMF49CpN8Bkw-mZklcDnkDaVDZbQ7Os1Q1ITEoHWvGXzQfM31X89bI8OD6sNfRwTv5Hto1uWQAs1N_prWTciBUr_aFdwE4ziXmJS707p_Ooej2fpIMf9bAp9raWW8qgmQLeRC1-LnVEi8tcWBJ"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-[var(--modal-bg)] via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8 border-l-2 border-[var(--accent-color)] pl-4">
+<p class="text-xs uppercase tracking-[0.2em] text-[var(--text-secondary)]">Archive Access</p>
+<p class="text-white font-serif text-lg italic">Variant 06 / 07</p>
+</div>
+</div>
+<div class="w-full md:w-1/2 p-8 md:p-12 lg:p-16 flex flex-col justify-center relative">
+<div class="mb-8">
+<div class="flex items-center gap-2 mb-4 text-[var(--accent-color)]">
+<span class="material-symbols-outlined text-sm">lock</span>
+<span class="text-xs font-bold tracking-widest uppercase">Restricted Content Detected</span>
+</div>
+<h2 class="text-4xl md:text-5xl lg:text-6xl text-white leading-tight font-serif mb-4">
+                        WAIT—YOU FORGOT YOUR <span class="italic text-[var(--text-secondary)]">SECRET BONUS.</span>
+</h2>
+<p class="text-[var(--text-secondary)] text-sm md:text-base leading-relaxed max-w-md">
+                        Before you depart to the surface web, claim your exclusive access key. We've reserved a hidden demo track and priority newsletter status just for you.
+                    </p>
+</div>
+<div class="space-y-4 mb-8">
+<div class="flex items-start gap-4 p-4 border border-[var(--border-color)] bg-[#111] hover:border-[var(--text-secondary)] transition-colors">
+<div class="flex-shrink-0 mt-1">
+<span class="material-symbols-outlined text-[var(--accent-color)]">music_note</span>
+</div>
+<div>
+<h3 class="text-white font-medium">Unreleased 'Midnight' Demo</h3>
+<p class="text-xs text-[var(--text-secondary)] mt-1">High-fidelity WAV format. Direct download.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 border border-[var(--border-color)] bg-[#111] hover:border-[var(--text-secondary)] transition-colors">
+<div class="flex-shrink-0 mt-1">
+<span class="material-symbols-outlined text-[var(--accent-color)]">mark_email_unread</span>
+</div>
+<div>
+<h3 class="text-white font-medium">Inner Circle Newsletter</h3>
+<p class="text-xs text-[var(--text-secondary)] mt-1">Early access to tour dates and merch drops.</p>
+</div>
+</div>
+</div>
+<form class="relative group" onsubmit="event.preventDefault();">
+<div class="relative flex items-center mb-6">
+<span class="absolute left-4 text-[var(--text-secondary)] material-symbols-outlined">alternate_email</span>
+<input class="w-full bg-black text-white pl-12 pr-4 py-4 border-b border-[var(--border-color)] focus:border-[var(--accent-color)] focus:ring-0 placeholder-neutral-600 transition-all outline-none text-lg tracking-wide" placeholder="Enter your private email" required="" type="email"/>
+</div>
+<button class="w-full py-5 px-6 shimmer-btn text-black font-bold uppercase tracking-widest text-sm hover:brightness-110 transition-all transform active:scale-[0.98] flex items-center justify-center gap-3" type="submit">
+<span class="material-symbols-outlined">key</span>
+                        Click to Unlock
+                    </button>
+<p class="mt-4 text-center text-[10px] text-neutral-600 uppercase tracking-wider">
+                        Secure 256-bit Encryption • Zero Spam Policy
+                    </p>
+</form>
+<div class="absolute top-0 right-0 p-8 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-9xl text-white">fingerprint</span>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>
